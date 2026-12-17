@@ -1,0 +1,1 @@
+function e(e,t={}){window.dataLayer?.push({event:e,...t})}function t(){document.addEventListener(`click`,t=>{let n=t.target.closest(`[data-track]`);n&&e(`cta_click`,{cta:n.dataset.track,href:n.href})})}export{e as n,t};
